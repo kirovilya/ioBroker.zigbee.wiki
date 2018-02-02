@@ -7,3 +7,24 @@
 Устройства SoC TI CC253x должны быть прошиты специальной ZNP-прошивкой (Zigbee network processor).
 
 [[Прошивка]]
+
+## Поддерживаемые устройства
+
+Проверена работа следующих устройств:
+
+* MFKZQ01LM Xiaomi Magic Cube Controller (shake, slide, flip90, flip180, tap, rotate, fall, wakeup, voltage)
+* SJCGQ11LM Aqara Smart Water Sensor (detected, voltage)
+* WXKG02LM Aqara Smart Light Switch Wireless (click left, click right, click both, voltage)
+* WSDCGQ11LM Aqara Temperature Humidity Sensor (humidity, pressure, temperature, voltage)
+* MCCGQ11LM Aqara Window Door Sensor (contact, voltage)
+* WXKG11LM Aqara Smart Wireless Switch (click, double click, voltage)
+* WXKG01LM Xiaomi Smart Wireless Switch (click, double click, triple, long click, voltage)
+* RTCGQ11LM Aqara Human Body Sensor (illuminance, occupancy, voltage)
+
+**Особенности подключения некоторых устройств!**
+
+При подключении (спаривании) нижеперечисленных устройств к координатору (шлюзу, стику) необходимо регулярно раз в 2-3 секунды нажимать кнопку подключения, чтобы устройство оставалось активным до окончания подключения (или окончания отсчета).
+
+* RTCGQ01LM Xiaomi Mi Smart IR Human Body Sensor 
+* MCCGQ01LM Xiaomi Mi Smart Door/Window Sensor
+* WXKG01LM Xiaomi Mi Smart Home Wireless Switch
