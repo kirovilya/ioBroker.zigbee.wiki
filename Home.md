@@ -19,9 +19,11 @@
 * WSDCGQ11LM Aqara Temperature Humidity Sensor (humidity, pressure, temperature, voltage)
 * WSDCGQ01LM Aqara Temperature Humidity Sensor (humidity, temperature, voltage)
 * MCCGQ11LM Aqara Window Door Sensor (contact, voltage)
+* MCCGQ01LM Xiaomi Mi Smart Door/Window Sensor (contact, voltage)
 * WXKG11LM Aqara Smart Wireless Switch (click, double click, voltage)
 * WXKG01LM Xiaomi Smart Wireless Switch (click, double click, triple, long click, voltage)
 * RTCGQ11LM Aqara Human Body Sensor (illuminance, occupancy, voltage)
+* RTCGQ01LM Xiaomi Mi Smart IR Human Body Sensor (illuminance, occupancy, voltage)
 
 **Особенности подключения некоторых устройств!**
 
