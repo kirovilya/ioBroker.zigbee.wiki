@@ -17,6 +17,7 @@
 * SJCGQ11LM Aqara Smart Water Sensor (detected, voltage)
 * WXKG02LM Aqara Smart Light Switch Wireless (click left, click right, click both, voltage)
 * WSDCGQ11LM Aqara Temperature Humidity Sensor (humidity, pressure, temperature, voltage)
+* WSDCGQ01LM Aqara Temperature Humidity Sensor (humidity, temperature, voltage)
 * MCCGQ11LM Aqara Window Door Sensor (contact, voltage)
 * WXKG11LM Aqara Smart Wireless Switch (click, double click, voltage)
 * WXKG01LM Xiaomi Smart Wireless Switch (click, double click, triple, long click, voltage)
