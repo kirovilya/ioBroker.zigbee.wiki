@@ -8,6 +8,46 @@
 
 [[Прошивка]]
 
+## Настройка адаптера
+
+Для запуска адаптера необходимо указать порт, на котором подключен CC253x.
+
+### Для Windows это порты COM**
+
+Их можно найти в Диспетчере устройств:
+
+![](https://github.com/kirovilya/files/blob/master/win-cc-port.PNG)
+
+[Windows-драйвер для cc253x](https://github.com/kirovilya/files/blob/master/swrc088c.zip)
+
+### Для Linux систем порт обычно бывает /dev/ttyACM0
+
+Если имя порта неизвестно, установите [serialport](https://www.npmjs.com/package/serialport) глобально:
+
+`$ npm install -g serialport`
+
+затем в командной строке выполните команду `serialport-list` для получения списка доступных портов:
+
+```
+$ serialport-list
+/dev/ttyACM0    usb-Texas_Instruments_TI_CC2531_USB_CDC___0X00124B000106B6C5-if00   Texas_Instruments
+/dev/ttyS0
+/dev/ttyS1
+```
+
+### Для контейнера Synology
+
+Нужно пробросить внешний порт:
+
+1. Запускаем контейнер с повышенным приоритетом
+
+![](https://github.com/kirovilya/files/blob/master/308829c7-22e6-48a3-9d63-38b1789d08ea.jpg)
+
+2. Коннектимся к Synology по SSH и даём команду
+sudo chmod 777 /dev/ttyACM0
+
+3. Ребутим контейнер
+
 ## Поддерживаемые устройства
 
 Проверена работа следующих устройств:
