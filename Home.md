@@ -52,6 +52,7 @@ sudo chmod 777 /dev/ttyACM0
 
 Проверена работа следующих устройств:
 
+* QBCZ11LM Aqara Smart Socket ZiGBee (state, load power, in use)
 * QBKG11LM Xiaomi Aqara Smart Wall Switch Line-Neutral Single-Button (click, state, load power)
 * JTYJ-GD-01LM/BW Xiaomi Smoke Alarm (detected, voltage)
 * ZNCZ02LM Xiaomi Smart Power Plug (state, load power, in use)
