@@ -20,7 +20,7 @@
 
 [Windows-драйвер для cc253x](https://github.com/kirovilya/files/blob/master/swrc088c.zip)
 
-### Для Linux систем порт обычно бывает /dev/ttyACM0
+### Для Linux систем порт обычно бывает /dev/ttyACM0, либо /dev/ttyUSB0 (для UART подключения)
 
 Если имя порта неизвестно, установите [serialport](https://www.npmjs.com/package/serialport) глобально:
 
