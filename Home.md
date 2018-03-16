@@ -9,7 +9,7 @@
 Шлюз Xiaomi | cc253x (стик)
 ------------| -------------
 ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Нужен аккаунт Xiaomi для начальной настройки в MiHome | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Независимость от аккаунта Xiaomi, Китая, наличия интернета
-![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Работает только с устройствами Xiaomi | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Возможность работы с другими Zigbee-устройствами (не только Xiaomi, уже проверено в IKEA TRÅDFRI bulb)
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Работает только с устройствами Xiaomi | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Возможность работы с другими Zigbee-устройствами (не только Xiaomi, уже проверено в IKEA TRÅDFRI bulb и FLOALT panel)
 ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Ограниченный (~10м) радиус доступности устройств | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Варианты с внешней антенной могут "услышать" устройства на достаточно большом расстоянии (~50м)
 ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Стоимость ~ $30 | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Стоимость ~ $10
 ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Отличный внешний вид | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Голое устройство, с корпусом стоят дороже
@@ -69,7 +69,8 @@ sudo chmod 777 /dev/ttyACM0
 
 Проверена работа следующих устройств:
 
-* TRÅDFRI bulb (state, level, colortemp)
+* IKEA FLOALT LED light panel (state, level, colortemp)
+* IKEA TRÅDFRI bulb (state, level, colortemp)
 * QBCZ11LM Aqara Smart Socket ZiGBee (state, load power, in use)
 * QBKG11LM Xiaomi Aqara Smart Wall Switch Line-Neutral Single-Button (click, state, load power)
 * JTYJ-GD-01LM/BW Xiaomi Smoke Alarm (detected, voltage)
@@ -97,7 +98,7 @@ sudo chmod 777 /dev/ttyACM0
 1. скрепкой нажать на кнопку подключения на 5 секунд (датчик переходит в режим спаривания)
 2. необходимо регулярно раз в 2-3 секунды нажимать скрепкой кнопку подключения, чтобы устройство оставалось активным до окончания подключения (или окончания отсчета).
 
-* TRÅDFRI bulb
+* IKEA TRÅDFRI bulb и FLOALT LED light panel
 
 1. отвязываем лампу от всего (5 раз вкл-выкл) и оставляем выключенной
 2. подносим близко к устройству (cc253x) 
