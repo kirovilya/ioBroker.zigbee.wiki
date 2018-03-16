@@ -69,10 +69,10 @@ sudo chmod 777 /dev/ttyACM0
 
 Проверена работа следующих устройств:
 
- | 
-------------| -------------
-IKEA FLOALT LED light panel (state, level, colortemp) | ![](https://github.com/kirovilya/ioBroker.zigbee/blob/master/admin/img/FLOALT.panel.WS.png)
-IKEA TRÅDFRI bulb (state, level, colortemp) | ![](https://github.com/kirovilya/ioBroker.zigbee/blob/master/admin/img/TRADFRI.bulb.E27.png)
+IKEA FLOALT LED light panel (state, level, colortemp) 
+![](https://github.com/kirovilya/ioBroker.zigbee/blob/master/admin/img/FLOALT.panel.WS.png)
+IKEA TRÅDFRI bulb (state, level, colortemp)
+![](https://github.com/kirovilya/ioBroker.zigbee/blob/master/admin/img/TRADFRI.bulb.E27.png)
 * QBCZ11LM Aqara Smart Socket ZiGBee (state, load power, in use)
 ![](https://github.com/kirovilya/ioBroker.zigbee/blob/master/admin/img/plug.png)
 * QBKG11LM Xiaomi Aqara Smart Wall Switch Line-Neutral Single-Button (click, state, load power)
