@@ -69,6 +69,7 @@ sudo chmod 777 /dev/ttyACM0
 
 Проверена работа следующих устройств:
 
+ | 
 ------------| -------------
 IKEA FLOALT LED light panel (state, level, colortemp) | ![](https://github.com/kirovilya/ioBroker.zigbee/blob/master/admin/img/FLOALT.panel.WS.png)
 IKEA TRÅDFRI bulb (state, level, colortemp) | ![](https://github.com/kirovilya/ioBroker.zigbee/blob/master/admin/img/TRADFRI.bulb.E27.png)
