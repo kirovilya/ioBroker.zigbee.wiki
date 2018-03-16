@@ -69,20 +69,25 @@ sudo chmod 777 /dev/ttyACM0
 
 Проверена работа следующих устройств:
 
-IKEA FLOALT LED light panel (state, level, colortemp) 
+* IKEA FLOALT LED light panel (state, level, colortemp)
+
 ![](https://github.com/kirovilya/ioBroker.zigbee/blob/master/admin/img/FLOALT.panel.WS.png)
-IKEA TRÅDFRI bulb (state, level, colortemp)
+
+* IKEA TRÅDFRI bulb (state, level, colortemp)
+
 ![](https://github.com/kirovilya/ioBroker.zigbee/blob/master/admin/img/TRADFRI.bulb.E27.png)
 * QBCZ11LM Aqara Smart Socket ZiGBee (state, load power, in use)
+
 ![](https://github.com/kirovilya/ioBroker.zigbee/blob/master/admin/img/plug.png)
 * QBKG11LM Xiaomi Aqara Smart Wall Switch Line-Neutral Single-Button (click, state, load power)
+
 ![](https://github.com/kirovilya/ioBroker.zigbee/blob/master/admin/img/ctrl_neutral1.png)
 * JTYJ-GD-01LM/BW Xiaomi Smoke Alarm (detected, voltage)
 ![](https://github.com/kirovilya/ioBroker.zigbee/blob/master/admin/img/smoke.png)
 * ZNCZ02LM Xiaomi Smart Power Plug (state, load power, in use)
 ![](https://github.com/kirovilya/ioBroker.zigbee/blob/master/admin/img/86plug.png)
 * QBKG03LM Xiaomi Aqara Light Switch (left is on, right is on, click left, click right, click both)
-
+![](https://github.com/kirovilya/ioBroker.zigbee/blob/master/admin/img/ctrl_ln2.png)
 * MFKZQ01LM Xiaomi Magic Cube Controller (shake, slide, flip90, flip180, tap, rotate, fall, wakeup, voltage)
 ![](https://github.com/kirovilya/ioBroker.zigbee/blob/master/admin/img/cube.png)
 * SJCGQ11LM Aqara Smart Water Sensor (detected, voltage)
