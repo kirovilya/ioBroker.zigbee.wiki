@@ -103,9 +103,9 @@ sudo chmod 777 /dev/ttyACM0
 * WSDCGQ11LM Aqara Temperature Humidity Sensor (humidity, pressure, temperature, voltage)
 
 ![](https://github.com/kirovilya/ioBroker.zigbee/blob/master/admin/img/aqara_temperature_sensor.png)
-* WSDCGQ01LM Aqara Temperature Humidity Sensor (humidity, temperature, voltage)
+* WSDCGQ01LM Xiaomi Smart Temperature Humidity Sensor (humidity, temperature, voltage)
 
-![](https://github.com/kirovilya/ioBroker.zigbee/blob/master/admin/img/aqara_numan_body_sensor.png)
+![](https://github.com/kirovilya/ioBroker.zigbee/blob/master/admin/img/sensor_ht.png)
 * MCCGQ11LM Aqara Window Door Sensor (contact, voltage)
 
 ![](https://github.com/kirovilya/ioBroker.zigbee/blob/master/admin/img/sensor_magnet_aq2.png)
