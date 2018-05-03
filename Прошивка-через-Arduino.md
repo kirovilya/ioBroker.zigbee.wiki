@@ -21,6 +21,8 @@ CCLib\Arduino\CCLib\Examples\CCLib_proxy\CCLib_proxy.ino
 
 3. Если не установлен pyserial, то выполнить
 `pip install -r requirements.txt`
+или
+`pip install pyserial`
 
 4. Соединить контакты согласно описанию https://github.com/kirovilya/CCLib#1-prepare-your-arduino-board
 **НО в моем случае я подключал совсем без резисторов и объединил контакты CC_DD_I и CC_DD_O вместе и подключил к DD контакту DEBUG-разъема!** 
