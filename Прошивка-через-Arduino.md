@@ -33,7 +33,7 @@ Chip information:
    Flash size : 256 Kb
     Page size : 2 Kb
     SRAM size : 8 Kb
-          USB : No
+          USB : Yes
 
 Device information:
  IEEE Address : 00124b0014aa
@@ -56,7 +56,7 @@ Debug config:
  [X] TIMER_SUSPEND
 ```
 
-6. Если всё успешно, то скачиваем [модифицированную для прошивки через Arduino прошивку] (https://github.com/kirovilya/files/blob/master/CC2531ZNP-Pro-Secure_LinkKeyJoin_mod.hex)
+6. Если всё успешно, то скачиваем [модифицированную для прошивки через Arduino прошивку](https://github.com/kirovilya/files/blob/master/CC2531ZNP-Pro-Secure_LinkKeyJoin_mod.hex)
 
 7. Запускаем прошивку (выполняется долго, порядка 1.5 часа):
 
