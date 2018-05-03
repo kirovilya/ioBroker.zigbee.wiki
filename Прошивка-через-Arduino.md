@@ -25,6 +25,8 @@ CCLib\Arduino\CCLib\Examples\CCLib_proxy\CCLib_proxy.ino
 4. Соединить контакты согласно описанию https://github.com/kirovilya/CCLib#1-prepare-your-arduino-board
 **НО в моем случае я подключал совсем без резисторов и объединил контакты CC_DD_I и CC_DD_O вместе и подключил к DD контакту DEBUG-разъема!** 
 
+![](https://www.waveshare.com/img/devkit/CC-Debugger/CC-Debugger-JTAG-Header.jpg)
+
 Соединял только 3 указанные контакта и GND. Во время прошивки стик должен быть подключен к USB.
 
 ![](https://github.com/kirovilya/files/blob/master/IMG_20180111_193941.jpg)
