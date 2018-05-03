@@ -10,8 +10,11 @@
 * Понижена скорость порта до 9600, т.к. на другой скорости выходя ошибки коммуникации:
 `ERROR: Could not read from the serial port!`
 
-## Проверял на Arduino UNO.
-1. Прошить в Arduino скетч
+## Проверял на Arduino UNO прошивал стик CC2531
+
+0. Скачиваем и распаковываем архив с библиотекой https://github.com/kirovilya/CCLib.
+
+1. Прошиваем в Arduino скетч
 CCLib\Arduino\CCLib\Examples\CCLib_proxy\CCLib_proxy.ino
 
 2. Если не установлен, то установить Python 2.7 или старше (проверял на python 2.7.13)
