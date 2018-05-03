@@ -20,7 +20,13 @@ CCLib\Arduino\CCLib\Examples\CCLib_proxy\CCLib_proxy.ino
 `pip install -r requirements.txt`
 
 4. Соединить контакты согласно описанию https://github.com/kirovilya/CCLib#1-prepare-your-arduino-board
-**НО в моем случае я подключал совсем без резисторов и объединил контакты CC_DD_I и CC_DD_O вместе и подключил к DD контакту DEBUG-разъема!**
+**НО в моем случае я подключал совсем без резисторов и объединил контакты CC_DD_I и CC_DD_O вместе и подключил к DD контакту DEBUG-разъема!** 
+
+Соединял только 3 указанные контакта и GND. Во время прошивки стик должен быть подключен к USB.
+
+![](https://github.com/kirovilya/files/blob/master/IMG_20180111_193941.jpg)
+![](https://github.com/kirovilya/files/blob/master/IMG_20180111_193923.jpg)
+![](https://github.com/kirovilya/files/blob/master/IMG_20180110_234401.jpg)
 
 5. После этого попытаться получить информацию о чипе - если это получится, значит подключение выполнено верно (пример для порта COM9 и чип cc2530):
 
@@ -55,6 +61,7 @@ Debug config:
  [X] DMA_PAUSE
  [X] TIMER_SUSPEND
 ```
+[Или вот еще один пример успешного подключения на Mac](https://github.com/wavesoft/CCLib/issues/22#issuecomment-384452424)
 
 6. Если всё успешно, то скачиваем [модифицированную для прошивки через Arduino прошивку](https://github.com/kirovilya/files/blob/master/CC2531ZNP-Pro-Secure_LinkKeyJoin_mod.hex)
 
