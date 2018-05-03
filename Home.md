@@ -2,6 +2,14 @@
 
 Драйвер использует библиотеку https://github.com/zigbeer/zigbee-shepherd реализующую шлюз (координатор) Zigbee-сети на базе SoC TI CC253x (и другими).
 
+## MQTT варианты
+
+Помимо драйвера для ioBroker, есть вариант реализации Zigbee-MQTT-шлюза с использованием устройств TI CC253x.
+
+* https://github.com/Koenkk/zigbee2mqtt - активно развивающийся проект, ориентированный в первую очередь для интеграции с HomeAssistant
+* https://github.com/starkun/xiaomi-zb2mqtt - проект базируется на коде текущего драйвера ioBroker
+* https://github.com/Frans-Willem/AqaraHub - проект на C++, активно стартовал, но почему-то приостановил развитие
+
 ## Плюсы и минусы в сравнении со шлюзом Xiaomi
 
 Основано на [заметке aspector на 4pda](http://4pda.ru/forum/index.php?showtopic=794186&view=findpost&p=70553896 )
