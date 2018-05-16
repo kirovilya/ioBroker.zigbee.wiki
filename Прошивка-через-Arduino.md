@@ -72,7 +72,7 @@ Debug config:
 
 6. Если всё успешно, то скачиваем [модифицированную для прошивки через Arduino прошивку](https://github.com/kirovilya/files/blob/master/CC2531ZNP-Pro-Secure_LinkKeyJoin_mod.hex)
 
-7. Запускаем прошивку (выполняется долго, порядка 2 часа):
+7. Запускаем прошивку (выполняется долго, порядка 2-3 часа):
 
 ```
 C:\Projects\ZigBee>python cc_write_flash.py -e -p COM9 --in=CC2531ZNP-Pro-Secure_LinkKeyJoin_mod.hex
