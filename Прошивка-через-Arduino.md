@@ -72,10 +72,10 @@ Debug config:
 
 6. Если всё успешно, то скачиваем [модифицированную для прошивки через Arduino прошивку](https://github.com/kirovilya/files/blob/master/CC2531ZNP-Pro-Secure_LinkKeyJoin_mod.hex)
 
-7. Запускаем прошивку (выполняется долго, порядка 1.5 часа):
+7. Запускаем прошивку (выполняется долго, порядка 2 часа):
 
 ```
-C:\Projects\ZigBee>python cc_write_flash.py -p COM9 --in=CC2531ZNP-Pro-Secure_LinkKeyJoin_mod.hex
+C:\Projects\ZigBee>python cc_write_flash.py -e -p COM9 --in=CC2531ZNP-Pro-Secure_LinkKeyJoin_mod.hex
 INFO: Found a CC2531 chip on COM9
 
 Chip information:
@@ -93,10 +93,19 @@ Sections in CC2531ZNP-Pro-Secure_LinkKeyJoin_mod.hex:
  0x3fff0   1 B
  0x2000   239616 B
 
-This is going to OVERWRITE the chip. Are you sure? <y/N>:  y
+This is going to ERASE and REPROGRAM the chip. Are you sure? <y/N>:  y
 
 Flashing:
+ - Chip erase...
  - Flashing 4 memory blocks...
- -> 0x0000 : 8176 bytes
-    Progress 0%...
+ -> 0x0000 : 8176 bytes 
+    Progress 100%... OK
+ -> 0x1ff6 : 10 bytes 
+    Progress 100%... OK
+ -> 0x3fff0 : 1 bytes 
+    Progress 100%... OK
+ -> 0x2000 : 239616 bytes 
+    Progress 100%... OK
+
+Completed
 ```
