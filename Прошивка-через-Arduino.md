@@ -35,11 +35,11 @@ CCLib\Arduino\CCLib\Examples\CCLib_proxy\CCLib_proxy.ino
 ![](https://github.com/kirovilya/files/blob/master/IMG_20180111_193923.jpg)
 ![](https://github.com/kirovilya/files/blob/master/IMG_20180110_234401.jpg)
 
-5. После этого попытаться получить информацию о чипе - если это получится, значит подключение выполнено верно (пример для порта COM9 и чип cc2530):
+5. После этого попытаться получить информацию о чипе - если это получится, значит подключение выполнено верно (пример для порта COM9):
 
 ```
 C:\Projects\CCLib\Python>python cc_info.py -p COM9
-INFO: Found a CC2530 chip on COM9
+INFO: Found a CC2531 chip on COM9
 
 Chip information:
       Chip ID : 0xb524
