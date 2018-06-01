@@ -1,4 +1,4 @@
-Прошивка через Arduino выполняется с использованием проекта https://github.com/wavesoft/CCLib
+Прошивка через Arduino (или ESP826) выполняется с использованием проекта https://github.com/wavesoft/CCLib
 
 **Но с небольшими доработками!!!**
 
@@ -17,12 +17,14 @@
 1. Прошиваем в Arduino скетч
 CCLib\Arduino\CCLib\Examples\CCLib_proxy\CCLib_proxy.ino
 
+**При прошивке через ESP8266, необходимо изменить подключение (п.5) и соответственно номера пинов в файле Arduino/CCLib/Examples/CCLib_proxy/CCLib_proxy.ino**
+
 2. Если не установлен, то установить Python 2.7 или старше (проверял на python 2.7.13)
 
 3. Если не установлен pyserial, то выполнить
 `pip install -r requirements.txt`
 или
-`pip install pyserial`
+`pip install pyserial==3.0.1`
 
 4. Соединить контакты согласно описанию https://github.com/kirovilya/CCLib#1-prepare-your-arduino-board
 **НО в моем случае я подключал совсем без резисторов и объединил контакты CC_DD_I и CC_DD_O вместе и подключил к DD контакту DEBUG-разъема!** 
