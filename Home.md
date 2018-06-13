@@ -7,7 +7,6 @@
 Помимо драйвера для ioBroker, есть вариант реализации Zigbee-MQTT-шлюза с использованием устройств TI CC253x.
 
 * https://github.com/Koenkk/zigbee2mqtt - активно развивающийся проект, ориентированный в первую очередь для интеграции с HomeAssistant
-* https://github.com/starkun/xiaomi-zb2mqtt - проект базируется на коде текущего драйвера ioBroker
 * https://github.com/Frans-Willem/AqaraHub - проект на C++, активно стартовал, но почему-то приостановил развитие
 
 ## Плюсы и минусы в сравнении со шлюзом Xiaomi
