@@ -1,3 +1,5 @@
+[![Как работает cc2531 роутер](https://img.youtube.com/vi/PsOcoxzcKlc/0.jpg)](https://www.youtube.com/watch?v=PsOcoxzcKlc)
+
 Всё началось [с обсуждения расширения покрытия Zigbee-сети](https://github.com/Koenkk/zigbee2mqtt/issues/52)
 Затем появилась [заметка о роутере на базе cc2530](http://ptvo.info/cc2530-based-zigbee-coordinator-and-router-112/) и уговорили автора сделать прошивку на базе cc2531 и [появилась заметка](http://ptvo.info/cc2531-based-router-firmware-136/).
 После этого телеграм-пользователь Yuri успешно проверил работу этой прошивки и написал мне описание процесса.
