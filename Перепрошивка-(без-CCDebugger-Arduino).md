@@ -8,6 +8,8 @@
 А для SBL-прошивки выполняется всё тоже самое, но выбирается сборка _CC2531 - ProdSBL_. В этом случае генерируется не hex-файл (680Кб), а bin-файл (234Кб).
 **За одним исключением - надо указать MAKE_CRC_SHDW вместо FAKE_CRC_SHDW в defined symbols.**
 
+Можно воспользоваться готовыми прошивками. Их можно найти в архивах по адресу https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator (файлы с расширением .bin).
+
 Эту прошивку надо прошивать через SerialBootTool. Она идет в комплекте с IAR, либо можно скачать отдельно тут http://processors.wiki.ti.com/index.php/File:SerialBootTool_1_3_2.zip
 
 При старте SerialBootTool надо выбрать Zigbee.
