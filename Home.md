@@ -48,7 +48,7 @@
 
 Если имя порта неизвестно, установите [serialport](https://www.npmjs.com/package/serialport) глобально:
 
-`$ npm install -g serialport`
+`$ npm install -g @serialport/list`
 
 затем в командной строке выполните команду `serialport-list` для получения списка доступных портов:
 
